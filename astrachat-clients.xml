@@ -1,0 +1,818 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <Project
+    xmlns="http://usefulinc.com/ns/doap#"
+    xmlns:xmpp="https://linkmauve.fr/ns/xmpp-doap#"
+    xmlns:schema="https://schema.org/"
+  >
+    <name>AstraChat XMPP Client</name>
+    <short-name>AstraChat</short-name>
+    <created>2022-11-02</created>
+    <shortdesc xml:lang="en">Cross Platform XMPP Client</shortdesc>
+    <description xml:lang="en">AstraChat is a cross platform XMPP client</description>
+    <homepage rdf:resource="https://www.astrachat.com" />
+    <download-page rdf:resource="https://www.astrachat.com/download" />
+    <license rdf:resource="https://www.astrachat.com/support/license" />
+    <language>en</language>
+    <schema:logo rdf:resource="https://www.astrachat.com/img/astrachat-icon.png" />
+    <programming-language>Rust</programming-language>
+    <os>iOS</os>
+    <os>Android</os>
+    <os>Linux</os>
+    <os>macOS</os>
+    <os>Windows</os>
+    <implements rdf:resource="https://xmpp.org/rfcs/rfc6120.html" />
+    <implements rdf:resource="https://xmpp.org/rfcs/rfc6121.html" />
+    <implements rdf:resource="https://xmpp.org/rfcs/rfc7395.html" />
+    <implements rdf:resource="https://xmpp.org/rfcs/rfc7590.html" />
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0004.html" />
+        <xmpp:version>2.13.2</xmpp:version>
+        <xmpp:status>partial</xmpp:status>
+        <xmpp:since>4.0.1</xmpp:since>
+        <xmpp:note>Fills in the forms the app itself needs; doesn't show others</xmpp:note>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0030.html" />
+        <xmpp:version>2.5.0</xmpp:version>
+        <xmpp:status>complete</xmpp:status>
+        <xmpp:since>4.0.1</xmpp:since>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0045.html" />
+        <xmpp:version>1.35.6</xmpp:version>
+        <xmpp:status>partial</xmpp:status>
+        <xmpp:since>4.0.1</xmpp:since>
+        <xmpp:note>No nickname registration</xmpp:note>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0047.html" />
+        <xmpp:version>2.0.1</xmpp:version>
+        <xmpp:status>partial</xmpp:status>
+        <xmpp:since>5.1.0</xmpp:since>
+        <xmpp:note>For files sent straight to a device; in IQ stanzas only</xmpp:note>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0048.html" />
+        <xmpp:version>1.2</xmpp:version>
+        <xmpp:status>partial</xmpp:status>
+        <xmpp:since>5.1.0</xmpp:since>
+        <xmpp:note>Groups only, for older apps; no web pages</xmpp:note>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0049.html" />
+        <xmpp:version>1.2</xmpp:version>
+        <xmpp:status>partial</xmpp:status>
+        <xmpp:since>5.1.0</xmpp:since>
+        <xmpp:note>For the group list of older apps</xmpp:note>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0054.html" />
+        <xmpp:version>1.3.0</xmpp:version>
+        <xmpp:status>complete</xmpp:status>
+        <xmpp:since>4.0.1</xmpp:since>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0059.html" />
+        <xmpp:version>1.0</xmpp:version>
+        <xmpp:status>partial</xmpp:status>
+        <xmpp:since>4.0.1</xmpp:since>
+        <xmpp:note>Newest page only; older pages are asked for by time</xmpp:note>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0060.html" />
+        <xmpp:version>1.30.0</xmpp:version>
+        <xmpp:status>partial</xmpp:status>
+        <xmpp:since>4.2.0</xmpp:since>
+        <xmpp:note>What personal eventing needs (XEP-0163)</xmpp:note>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0065.html" />
+        <xmpp:version>1.8.2</xmpp:version>
+        <xmpp:status>partial</xmpp:status>
+        <xmpp:since>5.1.0</xmpp:since>
+        <xmpp:note>TCP only; for files sent straight to a device</xmpp:note>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0066.html" />
+        <xmpp:version>1.6</xmpp:version>
+        <xmpp:status>partial</xmpp:status>
+        <xmpp:since>5.0.3</xmpp:since>
+        <xmpp:note>Marks links to shared files</xmpp:note>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0084.html" />
+        <xmpp:version>1.1.5</xmpp:version>
+        <xmpp:status>complete</xmpp:status>
+        <xmpp:since>5.0.3</xmpp:since>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0085.html" />
+        <xmpp:version>2.1</xmpp:version>
+        <xmpp:status>complete</xmpp:status>
+        <xmpp:since>3.1.8</xmpp:since>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0092.html" />
+        <xmpp:version>1.1</xmpp:version>
+        <xmpp:status>partial</xmpp:status>
+        <xmpp:since>4.1.0</xmpp:since>
+        <xmpp:note>Answers the account's own devices only, for privacy</xmpp:note>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0103.html" />
+        <xmpp:version>0.4.1</xmpp:version>
+        <xmpp:status>partial</xmpp:status>
+        <xmpp:since>5.1.0</xmpp:since>
+        <xmpp:note>Web addresses of shared files</xmpp:note>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0115.html" />
+        <xmpp:version>1.6.0</xmpp:version>
+        <xmpp:status>partial</xmpp:status>
+        <xmpp:since>4.0.1</xmpp:since>
+        <xmpp:note>Announces its own features; asks other apps instead of reading theirs</xmpp:note>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0124.html" />
+        <xmpp:version>1.11.2</xmpp:version>
+        <xmpp:status>partial</xmpp:status>
+        <xmpp:since>5.1.0</xmpp:since>
+        <xmpp:note>The last way to connect; no polling or key sequencing</xmpp:note>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0147.html" />
+        <xmpp:version>1.2</xmpp:version>
+        <xmpp:status>partial</xmpp:status>
+        <xmpp:since>5.1.0</xmpp:since>
+        <xmpp:note>Writing to or adding a person, and joining a group</xmpp:note>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0153.html" />
+        <xmpp:version>1.1.1</xmpp:version>
+        <xmpp:status>complete</xmpp:status>
+        <xmpp:since>4.0.1</xmpp:since>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0156.html" />
+        <xmpp:version>1.4.0</xmpp:version>
+        <xmpp:status>complete</xmpp:status>
+        <xmpp:since>4.3.3</xmpp:since>
+        <xmpp:note>WebSocket and BOSH, from host-meta in XML and JSON</xmpp:note>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0163.html" />
+        <xmpp:version>1.2.2</xmpp:version>
+        <xmpp:status>complete</xmpp:status>
+        <xmpp:since>4.2.0</xmpp:since>
+        <xmpp:note>Pictures, names, OMEMO, groups, read marks, deleted chats</xmpp:note>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0166.html" />
+        <xmpp:version>1.1.2</xmpp:version>
+        <xmpp:status>partial</xmpp:status>
+        <xmpp:since>4.0.1</xmpp:since>
+        <xmpp:note>Voice and video calls, and files</xmpp:note>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0167.html" />
+        <xmpp:version>1.2.3</xmpp:version>
+        <xmpp:status>partial</xmpp:status>
+        <xmpp:since>4.0.1</xmpp:since>
+        <xmpp:note>No mute or hold notices</xmpp:note>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0172.html" />
+        <xmpp:version>1.1</xmpp:version>
+        <xmpp:status>partial</xmpp:status>
+        <xmpp:since>5.1.0</xmpp:since>
+        <xmpp:note>For contacts; not in groups</xmpp:note>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0176.html" />
+        <xmpp:version>1.1.1</xmpp:version>
+        <xmpp:status>complete</xmpp:status>
+        <xmpp:since>4.0.1</xmpp:since>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0184.html" />
+        <xmpp:version>1.4.0</xmpp:version>
+        <xmpp:status>complete</xmpp:status>
+        <xmpp:since>3.1.8</xmpp:since>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0191.html" />
+        <xmpp:version>1.3</xmpp:version>
+        <xmpp:status>complete</xmpp:status>
+        <xmpp:since>5.0.3</xmpp:since>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0198.html" />
+        <xmpp:version>1.6.3</xmpp:version>
+        <xmpp:status>complete</xmpp:status>
+        <xmpp:since>5.1.0</xmpp:since>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0199.html" />
+        <xmpp:version>2.0.1</xmpp:version>
+        <xmpp:status>complete</xmpp:status>
+        <xmpp:since>4.0.1</xmpp:since>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0202.html" />
+        <xmpp:version>2.0</xmpp:version>
+        <xmpp:status>complete</xmpp:status>
+        <xmpp:since>5.1.0</xmpp:since>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0203.html" />
+        <xmpp:version>2.0</xmpp:version>
+        <xmpp:status>complete</xmpp:status>
+        <xmpp:since>4.3.0</xmpp:since>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0206.html" />
+        <xmpp:version>1.4</xmpp:version>
+        <xmpp:status>complete</xmpp:status>
+        <xmpp:since>5.1.0</xmpp:since>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0215.html" />
+        <xmpp:version>1.0.0</xmpp:version>
+        <xmpp:status>complete</xmpp:status>
+        <xmpp:since>4.0.1</xmpp:since>
+        <xmpp:note>STUN and TURN for calls</xmpp:note>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0223.html" />
+        <xmpp:version>1.1.1</xmpp:version>
+        <xmpp:status>complete</xmpp:status>
+        <xmpp:since>4.2.0</xmpp:since>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0234.html" />
+        <xmpp:version>0.19.1</xmpp:version>
+        <xmpp:status>partial</xmpp:status>
+        <xmpp:since>5.1.0</xmpp:since>
+        <xmpp:note>Sends and takes whole files; no requests for a file or a part of one</xmpp:note>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0237.html" />
+        <xmpp:version>1.3</xmpp:version>
+        <xmpp:status>complete</xmpp:status>
+        <xmpp:since>5.1.0</xmpp:since>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0245.html" />
+        <xmpp:version>1.0</xmpp:version>
+        <xmpp:status>complete</xmpp:status>
+        <xmpp:since>5.1.0</xmpp:since>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0249.html" />
+        <xmpp:version>1.2</xmpp:version>
+        <xmpp:status>partial</xmpp:status>
+        <xmpp:since>4.0.1</xmpp:since>
+        <xmpp:note>Asks for a group's password instead of taking it from the invitation</xmpp:note>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0260.html" />
+        <xmpp:version>1.0.3</xmpp:version>
+        <xmpp:status>partial</xmpp:status>
+        <xmpp:since>5.1.0</xmpp:since>
+        <xmpp:note>TCP only</xmpp:note>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0261.html" />
+        <xmpp:version>1.0</xmpp:version>
+        <xmpp:status>complete</xmpp:status>
+        <xmpp:since>5.1.0</xmpp:since>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0280.html" />
+        <xmpp:version>1.0.1</xmpp:version>
+        <xmpp:status>complete</xmpp:status>
+        <xmpp:since>4.0.1</xmpp:since>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0293.html" />
+        <xmpp:version>1.0.2</xmpp:version>
+        <xmpp:status>partial</xmpp:status>
+        <xmpp:since>4.0.1</xmpp:since>
+        <xmpp:note>Per codec only</xmpp:note>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0294.html" />
+        <xmpp:version>1.1.2</xmpp:version>
+        <xmpp:status>partial</xmpp:status>
+        <xmpp:since>4.0.1</xmpp:since>
+        <xmpp:note>No direction or mixed header sizes</xmpp:note>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0297.html" />
+        <xmpp:version>1.0</xmpp:version>
+        <xmpp:status>complete</xmpp:status>
+        <xmpp:since>4.3.0</xmpp:since>
+        <xmpp:note>For message copies and history</xmpp:note>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0300.html" />
+        <xmpp:version>1.0.0</xmpp:version>
+        <xmpp:status>partial</xmpp:status>
+        <xmpp:since>5.1.0</xmpp:since>
+        <xmpp:note>SHA-256 only</xmpp:note>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0308.html" />
+        <xmpp:version>1.2.1</xmpp:version>
+        <xmpp:status>complete</xmpp:status>
+        <xmpp:since>5.1.0</xmpp:since>
+        <xmpp:note>For fifteen minutes, any message</xmpp:note>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0313.html" />
+        <xmpp:version>1.1.3</xmpp:version>
+        <xmpp:status>complete</xmpp:status>
+        <xmpp:since>4.0.1</xmpp:since>
+        <xmpp:note>One-to-one chats and groups</xmpp:note>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0317.html" />
+        <xmpp:version>0.3.1</xmpp:version>
+        <xmpp:status>partial</xmpp:status>
+        <xmpp:since>5.1.0</xmpp:since>
+        <xmpp:note>Shows titles, and lets owners give one to each person; no colors</xmpp:note>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0319.html" />
+        <xmpp:version>1.0.2</xmpp:version>
+        <xmpp:status>complete</xmpp:status>
+        <xmpp:since>5.1.0</xmpp:since>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0320.html" />
+        <xmpp:version>1.0.0</xmpp:version>
+        <xmpp:status>complete</xmpp:status>
+        <xmpp:since>4.0.1</xmpp:since>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0333.html" />
+        <xmpp:version>1.0.0</xmpp:version>
+        <xmpp:status>partial</xmpp:status>
+        <xmpp:since>4.0.1</xmpp:since>
+        <xmpp:note>One-to-one chats only</xmpp:note>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0334.html" />
+        <xmpp:version>1.0.0</xmpp:version>
+        <xmpp:status>partial</xmpp:status>
+        <xmpp:since>4.3.0</xmpp:since>
+        <xmpp:note>Sends store and no-store</xmpp:note>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0338.html" />
+        <xmpp:version>1.0.0</xmpp:version>
+        <xmpp:status>complete</xmpp:status>
+        <xmpp:since>4.0.1</xmpp:since>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0339.html" />
+        <xmpp:version>1.0.1</xmpp:version>
+        <xmpp:status>complete</xmpp:status>
+        <xmpp:since>4.0.1</xmpp:since>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0352.html" />
+        <xmpp:version>1.0.0</xmpp:version>
+        <xmpp:status>complete</xmpp:status>
+        <xmpp:since>5.1.0</xmpp:since>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0353.html" />
+        <xmpp:version>0.6.0</xmpp:version>
+        <xmpp:status>complete</xmpp:status>
+        <xmpp:since>3.1.8</xmpp:since>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0357.html" />
+        <xmpp:version>0.4.1</xmpp:version>
+        <xmpp:status>complete</xmpp:status>
+        <xmpp:since>5.0.3</xmpp:since>
+        <xmpp:note>Android and iPhone; computers stay connected instead</xmpp:note>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0359.html" />
+        <xmpp:version>0.7.0</xmpp:version>
+        <xmpp:status>partial</xmpp:status>
+        <xmpp:since>5.0.3</xmpp:since>
+        <xmpp:note>Reads the ids of servers and groups; sends no origin-id</xmpp:note>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0363.html" />
+        <xmpp:version>1.2.0</xmpp:version>
+        <xmpp:status>partial</xmpp:status>
+        <xmpp:since>4.0.1</xmpp:since>
+        <xmpp:note>Doesn't say what an upload is for</xmpp:note>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0368.html" />
+        <xmpp:version>1.1.0</xmpp:version>
+        <xmpp:status>complete</xmpp:status>
+        <xmpp:since>4.0.1</xmpp:since>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0377.html" />
+        <xmpp:version>0.4.1</xmpp:version>
+        <xmpp:status>complete</xmpp:status>
+        <xmpp:since>5.1.0</xmpp:since>
+        <xmpp:note>When blocking someone</xmpp:note>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0380.html" />
+        <xmpp:version>0.4.0</xmpp:version>
+        <xmpp:status>partial</xmpp:status>
+        <xmpp:since>4.4.0</xmpp:since>
+        <xmpp:note>Marks encrypted messages; doesn't read the mark</xmpp:note>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0384.html" />
+        <xmpp:version>0.8.3</xmpp:version>
+        <xmpp:status>complete</xmpp:status>
+        <xmpp:since>4.4.0</xmpp:since>
+        <xmpp:note>Also 0.3.0, for older apps</xmpp:note>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0386.html" />
+        <xmpp:version>1.1.0</xmpp:version>
+        <xmpp:status>complete</xmpp:status>
+        <xmpp:since>5.1.0</xmpp:since>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0388.html" />
+        <xmpp:version>1.0.4</xmpp:version>
+        <xmpp:status>partial</xmpp:status>
+        <xmpp:since>5.1.0</xmpp:since>
+        <xmpp:note>No extra steps after the password, such as a second factor</xmpp:note>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0390.html" />
+        <xmpp:version>0.3.2</xmpp:version>
+        <xmpp:status>partial</xmpp:status>
+        <xmpp:since>5.1.0</xmpp:since>
+        <xmpp:note>Announces its own features; asks other apps instead of reading theirs</xmpp:note>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0391.html" />
+        <xmpp:version>0.1.2</xmpp:version>
+        <xmpp:status>partial</xmpp:status>
+        <xmpp:since>5.1.0</xmpp:since>
+        <xmpp:note>With OMEMO, for files sent straight to a device</xmpp:note>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0392.html" />
+        <xmpp:version>1.0.1</xmpp:version>
+        <xmpp:status>complete</xmpp:status>
+        <xmpp:since>5.1.0</xmpp:since>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0393.html" />
+        <xmpp:version>1.1.1</xmpp:version>
+        <xmpp:status>complete</xmpp:status>
+        <xmpp:since>5.1.0</xmpp:since>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0396.html" />
+        <xmpp:version>0.2.0</xmpp:version>
+        <xmpp:status>partial</xmpp:status>
+        <xmpp:since>5.1.0</xmpp:since>
+        <xmpp:note>AES-128-GCM only</xmpp:note>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0398.html" />
+        <xmpp:version>1.0.0</xmpp:version>
+        <xmpp:status>complete</xmpp:status>
+        <xmpp:since>5.1.0</xmpp:since>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0402.html" />
+        <xmpp:version>1.2.0</xmpp:version>
+        <xmpp:status>complete</xmpp:status>
+        <xmpp:since>4.0.1</xmpp:since>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0410.html" />
+        <xmpp:version>1.1.0</xmpp:version>
+        <xmpp:status>complete</xmpp:status>
+        <xmpp:since>5.1.0</xmpp:since>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0411.html" />
+        <xmpp:version>1.1.0</xmpp:version>
+        <xmpp:status>complete</xmpp:status>
+        <xmpp:since>5.1.0</xmpp:since>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0420.html" />
+        <xmpp:version>0.4.1</xmpp:version>
+        <xmpp:status>complete</xmpp:status>
+        <xmpp:since>4.4.0</xmpp:since>
+        <xmpp:note>With OMEMO</xmpp:note>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0421.html" />
+        <xmpp:version>1.0.1</xmpp:version>
+        <xmpp:status>complete</xmpp:status>
+        <xmpp:since>5.1.0</xmpp:since>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0424.html" />
+        <xmpp:version>0.6.0</xmpp:version>
+        <xmpp:status>complete</xmpp:status>
+        <xmpp:since>5.1.0</xmpp:since>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0425.html" />
+        <xmpp:version>0.3.2</xmpp:version>
+        <xmpp:status>partial</xmpp:status>
+        <xmpp:since>5.1.0</xmpp:since>
+        <xmpp:note>Moderators can't add a reason; shows those of others</xmpp:note>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0428.html" />
+        <xmpp:version>0.2.1</xmpp:version>
+        <xmpp:status>complete</xmpp:status>
+        <xmpp:since>5.1.0</xmpp:since>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0440.html" />
+        <xmpp:version>1.0.0</xmpp:version>
+        <xmpp:status>complete</xmpp:status>
+        <xmpp:since>5.1.0</xmpp:since>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0444.html" />
+        <xmpp:version>0.1.1</xmpp:version>
+        <xmpp:status>complete</xmpp:status>
+        <xmpp:since>4.3.0</xmpp:since>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0446.html" />
+        <xmpp:version>0.2.0</xmpp:version>
+        <xmpp:status>partial</xmpp:status>
+        <xmpp:since>5.1.0</xmpp:since>
+        <xmpp:note>No date, length or thumbnails</xmpp:note>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0447.html" />
+        <xmpp:version>0.3.1</xmpp:version>
+        <xmpp:status>partial</xmpp:status>
+        <xmpp:since>5.1.0</xmpp:since>
+        <xmpp:note>Not in encrypted chats</xmpp:note>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0454.html" />
+        <xmpp:version>0.1.0</xmpp:version>
+        <xmpp:status>complete</xmpp:status>
+        <xmpp:since>4.4.0</xmpp:since>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0455.html" />
+        <xmpp:version>0.4.0</xmpp:version>
+        <xmpp:status>complete</xmpp:status>
+        <xmpp:since>5.1.0</xmpp:since>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0466.html" />
+        <xmpp:version>0.1.0</xmpp:version>
+        <xmpp:status>complete</xmpp:status>
+        <xmpp:since>5.0.3</xmpp:since>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0474.html" />
+        <xmpp:version>0.5.0</xmpp:version>
+        <xmpp:status>complete</xmpp:status>
+        <xmpp:since>5.1.0</xmpp:since>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0484.html" />
+        <xmpp:version>0.2.0</xmpp:version>
+        <xmpp:status>complete</xmpp:status>
+        <xmpp:since>5.1.0</xmpp:since>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0486.html" />
+        <xmpp:version>0.1.0</xmpp:version>
+        <xmpp:status>complete</xmpp:status>
+        <xmpp:since>5.0.3</xmpp:since>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0490.html" />
+        <xmpp:version>1.1.0</xmpp:version>
+        <xmpp:status>complete</xmpp:status>
+        <xmpp:since>5.1.0</xmpp:since>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0492.html" />
+        <xmpp:version>0.2.0</xmpp:version>
+        <xmpp:status>partial</xmpp:status>
+        <xmpp:since>5.0.4</xmpp:since>
+        <xmpp:note>On or off for a group; no "only when mentioned"</xmpp:note>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0493.html" />
+        <xmpp:version>0.1.1</xmpp:version>
+        <xmpp:status>complete</xmpp:status>
+        <xmpp:since>5.1.0</xmpp:since>
+      </xmpp:SupportedXep>
+    </implements>
+    <release>
+      <Version>
+        <revision>5.1.1</revision>
+        <created>2026-12-28</created>
+      </Version>
+    </release>
+  </Project>
+</rdf:RDF>
