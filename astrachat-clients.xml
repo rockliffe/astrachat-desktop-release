@@ -346,9 +346,8 @@
       <xmpp:SupportedXep>
         <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0249.html" />
         <xmpp:version>1.2</xmpp:version>
-        <xmpp:status>partial</xmpp:status>
+        <xmpp:status>complete</xmpp:status>
         <xmpp:since>4.0.1</xmpp:since>
-        <xmpp:note>Asks for a group's password instead of taking it from the invitation</xmpp:note>
       </xmpp:SupportedXep>
     </implements>
     <implements>
@@ -461,7 +460,7 @@
         <xmpp:version>1.0.0</xmpp:version>
         <xmpp:status>partial</xmpp:status>
         <xmpp:since>4.0.1</xmpp:since>
-        <xmpp:note>One-to-one chats only</xmpp:note>
+        <xmpp:note>One-to-one chats and private groups</xmpp:note>
       </xmpp:SupportedXep>
     </implements>
     <implements>
@@ -530,6 +529,15 @@
         <xmpp:status>partial</xmpp:status>
         <xmpp:since>4.0.1</xmpp:since>
         <xmpp:note>Doesn't say what an upload is for</xmpp:note>
+      </xmpp:SupportedXep>
+    </implements>
+    <implements>
+      <xmpp:SupportedXep>
+        <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0367.html" />
+        <xmpp:version>0.3</xmpp:version>
+        <xmpp:status>partial</xmpp:status>
+        <xmpp:since>5.2.0</xmpp:since>
+        <xmpp:note>Only for pictures sent in one go</xmpp:note>
       </xmpp:SupportedXep>
     </implements>
     <implements>
@@ -688,9 +696,8 @@
       <xmpp:SupportedXep>
         <xmpp:xep rdf:resource="https://xmpp.org/extensions/xep-0425.html" />
         <xmpp:version>0.3.2</xmpp:version>
-        <xmpp:status>partial</xmpp:status>
+        <xmpp:status>complete</xmpp:status>
         <xmpp:since>5.1.0</xmpp:since>
-        <xmpp:note>Moderators can't add a reason; shows those of others</xmpp:note>
       </xmpp:SupportedXep>
     </implements>
     <implements>
@@ -810,8 +817,8 @@
     </implements>
     <release>
       <Version>
-        <revision>5.1.1</revision>
-        <created>2026-12-28</created>
+        <revision>5.2.0</revision>
+        <created>2026-12-30</created>
       </Version>
     </release>
   </Project>
